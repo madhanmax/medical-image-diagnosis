@@ -1,0 +1,7 @@
+{
+  "name": "AI Medical Image Diagnosis Assistant",
+  "description": "An advanced educational tool for preliminary medical image analysis using Gemini 3 Vision. Supports Chest X-rays, Brain MRIs, and Skin Lesion analysis with simulated ROI visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
